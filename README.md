@@ -1,0 +1,2 @@
+# consultation-booking-system-php-dummy
+The Student Consultation Booking System is a web-based system designed to help students book consultation sessions with lecturers.
